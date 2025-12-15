@@ -1,2 +1,2 @@
-# rgd-core-library-pg
-Postgres version of rgd-core-library
+# rgd-core-library
+Domain layer and shared components
